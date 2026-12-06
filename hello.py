@@ -1,1 +1,2 @@
-print("hellow world")
+def hello():
+    print("hellow world")

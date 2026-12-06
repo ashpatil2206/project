@@ -1,1 +1,2 @@
-print("o")
+def one():
+    print("o")
